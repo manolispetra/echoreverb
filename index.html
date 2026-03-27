@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECHO &amp; REVERB — The Twin OpNet Echoes</title>
+  <meta name="description" content="Two twins born in the first block of OpNet. One is the signal. One is the return. $ECHO &amp; $REVERB on Bitcoin L1." />
+  <meta property="og:title" content="ECHO &amp; REVERB — The Twin OpNet Echoes" />
+  <meta property="og:description" content="You already feel it in your wallet. The vibration never dies." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <div class="ambient-text" aria-hidden="true">
+    <span>IT STARTED AS A SIGNAL… NOW IT RETURNS STRONGER &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; IT STARTED AS A SIGNAL… NOW IT RETURNS STRONGER &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; IT STARTED AS A SIGNAL… NOW IT RETURNS STRONGER</span>
+    <span>THE VIBRATION NEVER DIES &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; $ECHO &nbsp;&nbsp; $REVERB &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; THE VIBRATION NEVER DIES &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; $ECHO &nbsp;&nbsp; $REVERB &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; THE VIBRATION NEVER DIES</span>
+    <span>OPNET GENESIS BLOCK &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; BITCOIN L1 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TWIN ECHOES &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; OPNET GENESIS BLOCK &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; BITCOIN L1 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TWIN ECHOES</span>
+    <span>IT STARTED AS A SIGNAL… NOW IT RETURNS STRONGER &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; IT STARTED AS A SIGNAL… NOW IT RETURNS STRONGER &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; IT STARTED AS A SIGNAL… NOW IT RETURNS STRONGER</span>
+    <span>ONE IS THE SIGNAL &nbsp;&nbsp; ONE IS THE RETURN &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ONE IS THE SIGNAL &nbsp;&nbsp; ONE IS THE RETURN &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ONE IS THE SIGNAL &nbsp;&nbsp; ONE IS THE RETURN</span>
+    <span>THE VIBRATION NEVER DIES &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; $ECHO &nbsp;&nbsp; $REVERB &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; THE VIBRATION NEVER DIES &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; $ECHO &nbsp;&nbsp; $REVERB &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; THE VIBRATION NEVER DIES</span>
+  </div>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-echo">ECHO</span><span class="logo-divider">&nbsp;⟨⟩&nbsp;</span><span class="logo-reverb">REVERB</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#lore">LORE</a></li>
+        <li><a href="#tokenomics">TOKENOMICS</a></li>
+        <li><a href="#roadmap">ROADMAP</a></li>
+        <li><a href="#mint" class="nav-cta">MINT TWIN</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <canvas id="waveCanvas" class="wave-canvas"></canvas>
+    <div class="particle-field" id="particleField"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">OPNET GENESIS &nbsp;·&nbsp; BITCOIN L1 &nbsp;·&nbsp; TWIN TOKENS</div>
+
+      <h1 class="hero-title">
+        <span class="title-line line-1">THE ECHO</span>
+        <span class="title-line line-2 glitch-text" data-text="HAS AWAKENED">HAS AWAKENED</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Two twins were born in the first block of OpNet.<br />
+        <span class="accent-teal">One is the signal.</span> &nbsp;<span class="accent-purple">One is the return.</span>
+      </p>
+
+      <div class="twin-tokens">
+        <div class="token-card echo-card">
+          <div class="token-figure">
+            <svg class="twin-svg echo-svg" viewBox="0 0 120 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <filter id="eg" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="3" result="b"/>
+                  <feComposite in="SourceGraphic" in2="b" operator="over"/>
+                </filter>
+              </defs>
+              <ellipse cx="60" cy="38" rx="22" ry="24" stroke="#00f5ff" stroke-width="1.5" filter="url(#eg)"/>
+              <ellipse cx="60" cy="38" rx="12" ry="14" stroke="#00f5ff" stroke-width="0.5" opacity="0.4"/>
+              <circle cx="52" cy="34" r="3" fill="#00f5ff"/>
+              <circle cx="68" cy="34" r="3" fill="#00f5ff"/>
+              <circle cx="52" cy="34" r="6" stroke="#00f5ff" stroke-width="0.5" opacity="0.3"/>
+              <circle cx="68" cy="34" r="6" stroke="#00f5ff" stroke-width="0.5" opacity="0.3"/>
+              <rect x="55" y="60" width="10" height="6" stroke="#00f5ff" stroke-width="1.2"/>
+              <path d="M38 62 L34 130 L86 130 L82 62 Z" stroke="#00f5ff" stroke-width="1.5" filter="url(#eg)"/>
+              <text x="60" y="103" text-anchor="middle" font-size="20" fill="#00f5ff" opacity="0.85" font-family="monospace">&#x20BF;</text>
+              <path d="M38 70 L20 75 L22 96 L38 89" stroke="#00f5ff" stroke-width="1.2"/>
+              <path d="M82 70 L100 75 L98 96 L82 89" stroke="#00f5ff" stroke-width="1.2"/>
+              <path d="M45 130 L40 185 L56 185 L60 150 L64 185 L80 185 L75 130 Z" stroke="#00f5ff" stroke-width="1.2"/>
+              <line x1="45" y1="80" x2="55" y2="80" stroke="#00f5ff" stroke-width="0.5" opacity="0.5"/>
+              <line x1="65" y1="80" x2="75" y2="80" stroke="#00f5ff" stroke-width="0.5" opacity="0.5"/>
+              <line x1="45" y1="110" x2="75" y2="110" stroke="#00f5ff" stroke-width="0.5" opacity="0.4"/>
+              <path d="M8 95 Q2 110 8 125" stroke="#00f5ff" stroke-width="1" opacity="0.5"/>
+              <path d="M2 88 Q-5 110 2 132" stroke="#00f5ff" stroke-width="0.6" opacity="0.25"/>
+              <path d="M112 95 Q118 110 112 125" stroke="#00f5ff" stroke-width="1" opacity="0.5"/>
+              <path d="M118 88 Q125 110 118 132" stroke="#00f5ff" stroke-width="0.6" opacity="0.25"/>
+            </svg>
+          </div>
+          <div class="token-label">$ECHO</div>
+          <div class="token-desc">The Original Pulse</div>
+        </div>
+
+        <div class="twin-collision">
+          <div class="collision-beam"></div>
+          <div class="collision-spark"></div>
+          <span class="vs-text">⟨⟩</span>
+        </div>
+
+        <div class="token-card reverb-card">
+          <div class="token-figure">
+            <svg class="twin-svg reverb-svg" viewBox="0 0 120 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <filter id="rg" x="-60%" y="-60%" width="220%" height="220%">
+                  <feGaussianBlur stdDeviation="2.5" result="b1"/>
+                  <feOffset dx="-3" dy="0" in="b1" result="s1"/>
+                  <feOffset dx="3" dy="0" in="b1" result="s2"/>
+                  <feMerge><feMergeNode in="s1"/><feMergeNode in="SourceGraphic"/><feMergeNode in="s2"/></feMerge>
+                </filter>
+              </defs>
+              <ellipse cx="60" cy="38" rx="22" ry="24" stroke="#9d00ff" stroke-width="1.5" filter="url(#rg)"/>
+              <ellipse cx="56" cy="38" rx="22" ry="24" stroke="#9d00ff" stroke-width="0.3" opacity="0.25"/>
+              <ellipse cx="64" cy="38" rx="22" ry="24" stroke="#00f5ff" stroke-width="0.3" opacity="0.15"/>
+              <ellipse cx="60" cy="38" rx="12" ry="14" stroke="#9d00ff" stroke-width="0.5" opacity="0.4"/>
+              <circle cx="52" cy="34" r="3" fill="#9d00ff" filter="url(#rg)"/>
+              <circle cx="68" cy="34" r="3" fill="#9d00ff" filter="url(#rg)"/>
+              <circle cx="49" cy="34" r="2" fill="#00f5ff" opacity="0.3"/>
+              <circle cx="71" cy="34" r="2" fill="#00f5ff" opacity="0.3"/>
+              <rect x="55" y="60" width="10" height="6" stroke="#9d00ff" stroke-width="1.2"/>
+              <path d="M38 62 L34 130 L86 130 L82 62 Z" stroke="#9d00ff" stroke-width="1.5" filter="url(#rg)"/>
+              <path d="M35 62 L31 130 L83 130 L79 62 Z" stroke="#9d00ff" stroke-width="0.35" opacity="0.2"/>
+              <text x="60" y="103" text-anchor="middle" font-size="20" fill="#9d00ff" opacity="0.85" font-family="monospace" filter="url(#rg)">&#x20BF;</text>
+              <path d="M38 70 L20 75 L22 96 L38 89" stroke="#9d00ff" stroke-width="1.2" filter="url(#rg)"/>
+              <path d="M82 70 L100 75 L98 96 L82 89" stroke="#9d00ff" stroke-width="1.2" filter="url(#rg)"/>
+              <path d="M45 130 L40 185 L56 185 L60 150 L64 185 L80 185 L75 130 Z" stroke="#9d00ff" stroke-width="1.2" filter="url(#rg)"/>
+              <line x1="45" y1="80" x2="55" y2="80" stroke="#9d00ff" stroke-width="0.5" opacity="0.5"/>
+              <line x1="65" y1="80" x2="75" y2="80" stroke="#9d00ff" stroke-width="0.5" opacity="0.5"/>
+              <line x1="42" y1="110" x2="78" y2="110" stroke="#9d00ff" stroke-width="0.5" opacity="0.4"/>
+              <path d="M8 95 Q2 110 8 125" stroke="#9d00ff" stroke-width="1" opacity="0.5"/>
+              <path d="M2 88 Q-5 110 2 132" stroke="#9d00ff" stroke-width="0.7" opacity="0.35"/>
+              <path d="M-5 82 Q-13 110 -5 138" stroke="#9d00ff" stroke-width="0.4" opacity="0.18"/>
+              <path d="M112 95 Q118 110 112 125" stroke="#9d00ff" stroke-width="1" opacity="0.5"/>
+              <path d="M118 88 Q125 110 118 132" stroke="#9d00ff" stroke-width="0.7" opacity="0.35"/>
+            </svg>
+          </div>
+          <div class="token-label reverb-label">$REVERB</div>
+          <div class="token-desc">The Endless Return</div>
+        </div>
+      </div>
+
+      <p class="hero-tagline">You already feel it in your wallet.<br /><em>The vibration never dies.</em></p>
+
+      <div class="hero-cta">
+        <a href="#mint" class="btn-primary">
+          <span class="btn-text">MINT YOUR TWIN</span>
+          <span class="btn-shine"></span>
+        </a>
+        <a href="#lore" class="btn-ghost">READ THE LORE ↓</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-val">21M</span><span class="stat-label">MAX SUPPLY</span></div>
+        <div class="stat-divider">|</div>
+        <div class="stat"><span class="stat-val">BTC L1</span><span class="stat-label">NATIVE CHAIN</span></div>
+        <div class="stat-divider">|</div>
+        <div class="stat"><span class="stat-val">TWIN</span><span class="stat-label">ALWAYS LINKED</span></div>
+        <div class="stat-divider">|</div>
+        <div class="stat"><span class="stat-val">∞</span><span class="stat-label">RESONANCE</span></div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span class="scroll-line"></span>
+      <span class="scroll-text">SCROLL</span>
+    </div>
+  </section>
+
+  <!-- LORE -->
+  <section class="lore section" id="lore">
+    <div class="container">
+      <div class="section-tag">// LORE.GENESIS</div>
+      <h2 class="section-title">IN THE BEGINNING<br /><span class="accent-teal">THERE WAS A SIGNAL</span></h2>
+      <div class="lore-grid">
+        <div class="lore-block reveal">
+          <div class="lore-glyph">⬡</div>
+          <h3>THE FIRST BLOCK</h3>
+          <p>When OpNet ignited its genesis block on Bitcoin L1, two frequencies were encoded into the chain's very first transaction. Not written by a developer. Not deployed by a team. They simply… <span class="accent-teal">appeared</span>.</p>
+          <p>The network's validators confirmed the block, but the signal inside it was unlike anything they had processed. It resonated. It echoed. It returned.</p>
+        </div>
+        <div class="lore-block lore-echo-block reveal">
+          <div class="lore-icon-wrap echo-icon-wrap">
+            <svg viewBox="0 0 60 60" fill="none" width="60" height="60">
+              <circle cx="30" cy="30" r="28" stroke="#00f5ff" stroke-width="1"/>
+              <circle cx="30" cy="30" r="18" stroke="#00f5ff" stroke-width="0.5" opacity="0.6"/>
+              <circle cx="30" cy="30" r="8" fill="#00f5ff" opacity="0.9"/>
+              <line x1="30" y1="2" x2="30" y2="10" stroke="#00f5ff" stroke-width="1.5"/>
+              <line x1="58" y1="30" x2="50" y2="30" stroke="#00f5ff" stroke-width="1.5"/>
+              <line x1="30" y1="58" x2="30" y2="50" stroke="#00f5ff" stroke-width="1.5"/>
+              <line x1="2" y1="30" x2="10" y2="30" stroke="#00f5ff" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3 class="accent-teal">$ECHO — THE SIGNAL</h3>
+          <p>Pure. Direct. Absolute. $ECHO is the <strong>original pulse</strong> — the first vibration sent outward from the genesis block into the mempool of eternity.</p>
+          <p>It does not wait. It does not repeat. It simply <em class="accent-teal">is</em> — a clean signal that travels through the blockchain at the speed of consensus.</p>
+          <p>Those who hold $ECHO hold the origin. They are the source.</p>
+        </div>
+        <div class="lore-block lore-reverb-block reveal">
+          <div class="lore-icon-wrap">
+            <svg viewBox="0 0 60 60" fill="none" width="60" height="60">
+              <circle cx="30" cy="30" r="28" stroke="#9d00ff" stroke-width="1"/>
+              <circle cx="30" cy="30" r="21" stroke="#9d00ff" stroke-width="0.5" opacity="0.6"/>
+              <circle cx="30" cy="30" r="14" stroke="#9d00ff" stroke-width="0.5" opacity="0.4"/>
+              <circle cx="30" cy="30" r="7" stroke="#9d00ff" stroke-width="0.5" opacity="0.8"/>
+              <circle cx="30" cy="30" r="3" fill="#9d00ff"/>
+              <circle cx="27" cy="30" r="28" stroke="#00f5ff" stroke-width="0.3" opacity="0.2"/>
+            </svg>
+          </div>
+          <h3 class="accent-purple">$REVERB — THE RETURN</h3>
+          <p>Distorted. Amplified. Eternal. $REVERB is the <strong>endless return</strong> — every echo that bounces back from the walls of the chain, layered and multiplied.</p>
+          <p>The signal hit the blockchain. The blockchain pushed it back. <em class="accent-purple">Stronger each time.</em> REVERB carries every layer of every bounce since the beginning.</p>
+          <p>Those who hold $REVERB hold every reflection ever cast.</p>
+        </div>
+        <div class="lore-block reveal">
+          <div class="lore-glyph" style="color:var(--purple)">∞</div>
+          <h3>THE TWIN BOND</h3>
+          <p>ECHO and REVERB are not two separate tokens. They are <span class="accent-teal">one frequency</span> split across two dimensions of the same waveform.</p>
+          <p>When you hold one, you feel the other. The wallet that carries both becomes a tuning fork — resonating at the exact frequency of OpNet's genesis. The protocol sees you. The chain hums back.</p>
+          <p class="lore-quote">"It started as a signal… now it returns stronger."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOKENOMICS -->
+  <section class="tokenomics section" id="tokenomics">
+    <div class="container">
+      <div class="section-tag">// TOKENOMICS.TWIN</div>
+      <h2 class="section-title">THE <span class="accent-teal">DUAL</span> FREQUENCY<br /><span class="accent-purple">ARCHITECTURE</span></h2>
+      <div class="token-overview reveal">
+        <div class="tok-card echo-tok">
+          <div class="tok-header">
+            <span class="tok-sym">$ECHO</span>
+            <span class="tok-badge">THE SIGNAL</span>
+          </div>
+          <div class="tok-rows">
+            <div class="tok-row"><span>Max Supply</span><span>21,000,000</span></div>
+            <div class="tok-row"><span>Chain</span><span>Bitcoin L1 · OpNet</span></div>
+            <div class="tok-row"><span>Type</span><span>OP-20</span></div>
+            <div class="tok-row"><span>Transfer Fee</span><span>0%</span></div>
+          </div>
+          <div class="dist-label-text">Distribution</div>
+          <div class="dist-bar">
+            <div class="ds" style="width:40%;background:#00f5ff" title="Community 40%"></div>
+            <div class="ds" style="width:25%;background:#00c2cc" title="Liquidity 25%"></div>
+            <div class="ds" style="width:20%;background:#007e88" title="Ecosystem 20%"></div>
+            <div class="ds" style="width:15%;background:#003d42" title="Team 15%"></div>
+          </div>
+          <div class="dist-leg">
+            <span><i style="background:#00f5ff"></i>Community 40%</span>
+            <span><i style="background:#00c2cc"></i>Liquidity 25%</span>
+            <span><i style="background:#007e88"></i>Ecosystem 20%</span>
+            <span><i style="background:#003d42"></i>Team 15%</span>
+          </div>
+        </div>
+        <div class="tok-sep"><div class="tok-sep-line"></div><span>⟨⟩</span><div class="tok-sep-line"></div></div>
+        <div class="tok-card reverb-tok">
+          <div class="tok-header">
+            <span class="tok-sym" style="color:var(--purple)">$REVERB</span>
+            <span class="tok-badge" style="color:var(--purple);border-color:rgba(157,0,255,.3);background:rgba(157,0,255,.05)">THE RETURN</span>
+          </div>
+          <div class="tok-rows">
+            <div class="tok-row"><span>Max Supply</span><span>21,000,000</span></div>
+            <div class="tok-row"><span>Chain</span><span>Bitcoin L1 · OpNet</span></div>
+            <div class="tok-row"><span>Type</span><span>OP-20</span></div>
+            <div class="tok-row"><span>Reflection</span><span>2% → $ECHO Holders</span></div>
+          </div>
+          <div class="dist-label-text">Distribution</div>
+          <div class="dist-bar">
+            <div class="ds" style="width:40%;background:#9d00ff" title="Community 40%"></div>
+            <div class="ds" style="width:25%;background:#7300bb" title="Liquidity 25%"></div>
+            <div class="ds" style="width:20%;background:#4a007a" title="Ecosystem 20%"></div>
+            <div class="ds" style="width:15%;background:#200035" title="Team 15%"></div>
+          </div>
+          <div class="dist-leg">
+            <span><i style="background:#9d00ff"></i>Community 40%</span>
+            <span><i style="background:#7300bb"></i>Liquidity 25%</span>
+            <span><i style="background:#4a007a"></i>Ecosystem 20%</span>
+            <span><i style="background:#200035"></i>Team 15%</span>
+          </div>
+        </div>
+      </div>
+      <div class="mechanic-wrap reveal">
+        <h3 class="mech-title">THE TWIN RESONANCE MECHANIC</h3>
+        <div class="mechanic-grid">
+          <div class="mech-card"><div class="mech-icon">⚡</div><h4>Dual Mint</h4><p>Minting $ECHO automatically queues a mirrored $REVERB mint at the same block height. They are always born together.</p></div>
+          <div class="mech-card"><div class="mech-icon">🔄</div><h4>Reflection Loop</h4><p>Every $REVERB transfer reflects 2% back to $ECHO holders — the signal always returns to its source.</p></div>
+          <div class="mech-card"><div class="mech-icon">🔒</div><h4>Twin Lock</h4><p>Holding both tokens unlocks "Twin Resonance" mode — enhanced governance weight and exclusive airdrop access.</p></div>
+          <div class="mech-card"><div class="mech-icon">∞</div><h4>Eternal Burn</h4><p>When one twin is burned, the other's supply ceiling tightens. Scarcity is shared. Rarity is compounded.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section class="roadmap section" id="roadmap">
+    <div class="container">
+      <div class="section-tag">// ROADMAP.FREQUENCY</div>
+      <h2 class="section-title">THE SIGNAL<br /><span class="accent-purple">PROPAGATES</span></h2>
+      <div class="roadmap-track">
+        <div class="roadmap-spine"></div>
+        <div class="roadmap-item reveal">
+          <div class="roadmap-node active-node"><span class="node-pulse"></span>⬡</div>
+          <div class="roadmap-content">
+            <div class="phase-tag" style="color:var(--teal)">PHASE 01 — NOW LIVE</div>
+            <h3>GENESIS SIGNAL</h3>
+            <ul>
+              <li>✓ OpNet smart contract deployment</li>
+              <li>✓ Twin token architecture design</li>
+              <li>✓ Community presale launch</li>
+              <li>✓ Website &amp; lore reveal</li>
+              <li>⟳ Whitepaper publication</li>
+            </ul>
+          </div>
+        </div>
+        <div class="roadmap-item reveal">
+          <div class="roadmap-node">◈</div>
+          <div class="roadmap-content">
+            <div class="phase-tag">PHASE 02 — Q2 2025</div>
+            <h3>FIRST REFLECTION</h3>
+            <ul>
+              <li>○ DEX listings on OpNet native exchange</li>
+              <li>○ Twin Resonance staking launch</li>
+              <li>○ Airdrop to $ECHO genesis holders</li>
+              <li>○ Community DAO formation</li>
+              <li>○ NFT collection for Twin holders</li>
+            </ul>
+          </div>
+        </div>
+        <div class="roadmap-item reveal">
+          <div class="roadmap-node">◈</div>
+          <div class="roadmap-content">
+            <div class="phase-tag">PHASE 03 — Q3 2025</div>
+            <h3>ECHO CHAMBER</h3>
+            <ul>
+              <li>○ Cross-chain bridge (BTC → ETH → SOL)</li>
+              <li>○ ECHO &amp; REVERB yield vaults</li>
+              <li>○ On-chain governance system</li>
+              <li>○ Partner protocol integrations</li>
+              <li>○ Viral meme campaign: global resonance</li>
+            </ul>
+          </div>
+        </div>
+        <div class="roadmap-item reveal">
+          <div class="roadmap-node">◈</div>
+          <div class="roadmap-content">
+            <div class="phase-tag">PHASE 04 — Q4 2025+</div>
+            <h3>THE ENDLESS RETURN</h3>
+            <ul>
+              <li>○ Top-tier CEX listing campaign</li>
+              <li>○ REVERB amplifier protocol v2</li>
+              <li>○ Twin avatar metaverse integration</li>
+              <li>○ Bitcoin L1 DeFi expansion</li>
+              <li>○ The vibration never dies.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section class="community section" id="community">
+    <div class="container" style="text-align:center">
+      <div class="section-tag">// COMMUNITY.RESONANCE</div>
+      <h2 class="section-title">JOIN THE<br /><span class="accent-teal">FREQUENCY</span></h2>
+      <p class="section-sub">The signal grows stronger with every new holder. Become part of the first twin community on Bitcoin L1.</p>
+      <div class="comm-links reveal">
+        <a href="#" class="comm-link"><div class="comm-icon">𝕏</div><span>TWITTER</span></a>
+        <a href="#" class="comm-link"><div class="comm-icon">✈</div><span>TELEGRAM</span></a>
+        <a href="#" class="comm-link"><div class="comm-icon">◈</div><span>DISCORD</span></a>
+        <a href="#" class="comm-link"><div class="comm-icon">⊛</div><span>GITHUB</span></a>
+      </div>
+      <div class="ticker-wrap reveal">
+        <div class="ticker" id="ticker">
+          <span>$ECHO ⟩ SIGNAL STRENGTH: MAXIMUM</span><span class="t-sep">⬡</span>
+          <span>$REVERB ⟩ RETURN AMPLITUDE: GROWING</span><span class="t-sep">⬡</span>
+          <span>OPNET GENESIS BLOCK ⟩ CONFIRMED</span><span class="t-sep">⬡</span>
+          <span>TWIN RESONANCE ⟩ ACTIVE</span><span class="t-sep">⬡</span>
+          <span>BITCOIN L1 ⟩ ONLINE</span><span class="t-sep">⬡</span>
+          <span>THE VIBRATION NEVER DIES</span><span class="t-sep">⬡</span>
+          <span>$ECHO ⟩ SIGNAL STRENGTH: MAXIMUM</span><span class="t-sep">⬡</span>
+          <span>$REVERB ⟩ RETURN AMPLITUDE: GROWING</span><span class="t-sep">⬡</span>
+          <span>OPNET GENESIS BLOCK ⟩ CONFIRMED</span><span class="t-sep">⬡</span>
+          <span>TWIN RESONANCE ⟩ ACTIVE</span><span class="t-sep">⬡</span>
+          <span>BITCOIN L1 ⟩ ONLINE</span><span class="t-sep">⬡</span>
+          <span>THE VIBRATION NEVER DIES</span><span class="t-sep">⬡</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MINT -->
+  <section class="mint section" id="mint">
+    <canvas id="mintCanvas" class="mint-canvas"></canvas>
+    <div class="container" style="text-align:center">
+      <div class="section-tag">// PRESALE.ACTIVE</div>
+      <h2 class="section-title">MINT YOUR<br /><span class="accent-teal">TWIN</span></h2>
+      <p class="section-sub">The presale is live. Mint both tokens simultaneously and unlock Twin Resonance from block zero.</p>
+      <div class="mint-grid reveal">
+        <div class="mint-card echo-mc">
+          <div class="mc-header"><span class="mc-name">$ECHO</span><span class="mc-tag">THE SIGNAL</span></div>
+          <div class="mc-price"><span class="mc-val">0.00042</span><span class="mc-unit">BTC / token</span></div>
+          <div class="mc-prog-wrap">
+            <div class="mc-prog-labels"><span>Minted</span><span>8,400,000 / 21,000,000</span></div>
+            <div class="mc-prog-bar"><div class="mc-fill echo-fill" style="width:40%"></div></div>
+          </div>
+          <div class="mc-perks">
+            <div class="perk">✓ Genesis holder status</div>
+            <div class="perk">✓ DAO governance rights</div>
+            <div class="perk">✓ 2% REVERB reflections</div>
+          </div>
+          <button class="btn-mint echo-btn" onclick="handleMint(this,'$ECHO')">MINT $ECHO</button>
+        </div>
+
+        <div class="mint-twin reveal">
+          <div class="twin-rec">⭐ RECOMMENDED</div>
+          <h3>MINT BOTH TWINS</h3>
+          <p>Receive $ECHO + $REVERB simultaneously. Twin Resonance mode activates instantly.</p>
+          <div class="twin-bonuses">
+            <div class="tbonus">+10% bonus tokens</div>
+            <div class="tbonus">Early NFT drop access</div>
+            <div class="tbonus">Twin Resonance badge</div>
+            <div class="tbonus">DAO multiplier 2×</div>
+          </div>
+          <button class="btn-primary" onclick="handleMint(this,'TWIN BUNDLE')" style="width:100%;margin-bottom:.75rem">
+            <span class="btn-text">MINT TWIN BUNDLE</span>
+            <span class="btn-shine"></span>
+          </button>
+          <div class="twin-note">0.00042 + 0.00038 BTC — save 10%</div>
+        </div>
+
+        <div class="mint-card reverb-mc">
+          <div class="mc-header"><span class="mc-name" style="color:var(--purple)">$REVERB</span><span class="mc-tag" style="color:var(--purple);border-color:rgba(157,0,255,.3);background:rgba(157,0,255,.05)">THE RETURN</span></div>
+          <div class="mc-price"><span class="mc-val" style="color:var(--purple)">0.00038</span><span class="mc-unit">BTC / token</span></div>
+          <div class="mc-prog-wrap">
+            <div class="mc-prog-labels"><span>Minted</span><span>6,300,000 / 21,000,000</span></div>
+            <div class="mc-prog-bar"><div class="mc-fill reverb-fill" style="width:30%"></div></div>
+          </div>
+          <div class="mc-perks">
+            <div class="perk" style="color:rgba(157,0,255,.7)">✓ Amplifier node access</div>
+            <div class="perk" style="color:rgba(157,0,255,.7)">✓ Yield vault priority</div>
+            <div class="perk" style="color:rgba(157,0,255,.7)">✓ Phase 2 airdrop</div>
+          </div>
+          <button class="btn-mint reverb-btn" onclick="handleMint(this,'$REVERB')">MINT $REVERB</button>
+        </div>
+      </div>
+      <div class="mint-notice reveal">
+        <p>⚠ Presale conducted via OpNet smart contract on Bitcoin L1. Ensure your wallet supports OP-20 tokens. Connect with Unisat or Xverse. All transactions are final and on-chain.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-wave-line"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo"><span class="logo-echo">ECHO</span><span class="logo-divider">&nbsp;⟨⟩&nbsp;</span><span class="logo-reverb">REVERB</span></div>
+          <p>The first native OpNet twin echoes on Bitcoin L1. Born from the genesis block. Vibrating forever.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Telegram">✈</a>
+            <a href="#" aria-label="Discord">◈</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>NAVIGATE</h4>
+          <ul>
+            <li><a href="#lore">Lore</a></li>
+            <li><a href="#tokenomics">Tokenomics</a></li>
+            <li><a href="#roadmap">Roadmap</a></li>
+            <li><a href="#mint">Mint</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>RESOURCES</h4>
+          <ul>
+            <li><a href="#">Whitepaper</a></li>
+            <li><a href="#">Smart Contract</a></li>
+            <li><a href="#">OpNet Docs</a></li>
+            <li><a href="#">Audit Report</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>LEGAL</h4>
+          <ul>
+            <li><a href="#">Disclaimer</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+          </ul>
+          <p style="font-family:var(--font-mono);font-size:.6rem;color:rgba(255,255,255,.2);margin-top:1rem;line-height:1.5">This is a meme token project. Not financial advice. DYOR.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 ECHO &amp; REVERB. All frequencies reserved.</span>
+        <span class="footer-signal">It started as a signal… now it returns stronger.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
